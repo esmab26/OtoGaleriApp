@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Kayıt Ol</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QWidget#Form {
+        background: transparent;
+    }
+   </string>
+  </property>
+  
+  <layout class="QHBoxLayout" name="horizontalLayout">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   
+   <item>
+    <widget class="QFrame" name="ana_cerceve">
+     <property name="styleSheet">
+      <string notr="true">
+       QFrame#ana_cerceve {
+           background-color: transparent;
+           border-radius: 20px;
+       }
+      </string>
+     </property>
+     <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+     <property name="frameShadow"><enum>QFrame::Raised</enum></property>
+     
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <property name="spacing"><number>0</number></property>
+      <property name="leftMargin"><number>0</number></property>
+      <property name="topMargin"><number>0</number></property>
+      <property name="rightMargin"><number>0</number></property>
+      <property name="bottomMargin"><number>0</number></property>
+      
+      <item>
+       <widget class="QFrame" name="sol_panel">
+        <property name="styleSheet">
+         <string notr="true">
+          QFrame#sol_panel {
+              background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 #3a1c71, stop:0.5 #d76d77, stop:1 #ffaf7b);
+              border-top-left-radius: 20px;
+              border-bottom-left-radius: 20px;
+          }
+         </string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_sol">
+         <item>
+          <spacer name="verticalSpacer_sol_ust">
+           <property name="orientation"><enum>Qt::Vertical</enum></property>
+           <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QLabel" name="marka_baslik">
+           <property name="styleSheet">
+            <string notr="true">color: white; font-size: 38pt; font-weight: bold; font-family: 'Segoe UI', sans-serif;</string>
+           </property>
+           <property name="text"><string>SürüşeGEL</string></property>
+           <property name="alignment"><set>Qt::AlignCenter</set></property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="slogan">
+           <property name="styleSheet">
+            <string notr="true">color: rgba(255, 255, 255, 220); font-size: 14pt; font-style: italic;</string>
+           </property>
+           <property name="text"><string>&quot;Hayallerinizdeki araca giden yol.&quot;</string></property>
+           <property name="alignment"><set>Qt::AlignCenter</set></property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="verticalSpacer_sol_alt">
+           <property name="orientation"><enum>Qt::Vertical</enum></property>
+           <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+          </spacer>
+         </item>
+        </layout>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QFrame" name="sag_panel">
+        <property name="minimumSize"><size><width>450</width><height>0</height></size></property>
+        <property name="maximumSize"><size><width>500</width><height>16777215</height></size></property>
+        <property name="styleSheet">
+         <string notr="true">
+          QFrame#sag_panel {
+              background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #ffffff, stop:1 #fceef0);
+              border-top-right-radius: 20px;
+              border-bottom-right-radius: 20px;
+          }
+         </string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_sag">
+         <property name="spacing"><number>15</number></property>
+         <property name="leftMargin"><number>50</number></property>
+         <property name="rightMargin"><number>50</number></property>
+         <property name="topMargin"><number>40</number></property>
+         <property name="bottomMargin"><number>40</number></property>
+         
+         <item>
+          <spacer name="verticalSpacer_form_ust">
+           <property name="orientation"><enum>Qt::Vertical</enum></property>
+           <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QLabel" name="giris_baslik">
+           <property name="styleSheet">
+            <string notr="true">color: #4a2c4a; font-size: 26pt; font-weight: bold;</string>
+           </property>
+           <property name="text"><string>Hesap Oluştur</string></property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="giris_altbaslik">
+           <property name="styleSheet">
+            <string notr="true">color: #8e7f8e; font-size: 11pt;</string>
+           </property>
+           <property name="text"><string>Lütfen bilgilerinizi giriniz.</string></property>
+          </widget>
+         </item>
+         
+         <item><widget class="QLineEdit" name="ad_soyad"><property name="placeholderText"><string>Ad Soyad</string></property><property name="styleSheet"><string>QLineEdit{padding:12px; border-radius:10px; border:1px solid #e0d0e0;}</string></property></widget></item>
+         <item><widget class="QLineEdit" name="email"><property name="placeholderText"><string>E-posta Adresi</string></property><property name="styleSheet"><string>QLineEdit{padding:12px; border-radius:10px; border:1px solid #e0d0e0;}</string></property></widget></item>
+         <item><widget class="QLineEdit" name="sifre"><property name="echoMode"><enum>QLineEdit::Password</enum></property><property name="placeholderText"><string>Şifre</string></property><property name="styleSheet"><string>QLineEdit{padding:12px; border-radius:10px; border:1px solid #e0d0e0;}</string></property></widget></item>
+         <item><widget class="QLineEdit" name="sifre_tekrar"><property name="echoMode"><enum>QLineEdit::Password</enum></property><property name="placeholderText"><string>Şifre Tekrar</string></property><property name="styleSheet"><string>QLineEdit{padding:12px; border-radius:10px; border:1px solid #e0d0e0;}</string></property></widget></item>
+         
+         <item>
+          <widget class="QCheckBox" name="kullanm_kosullari">
+           <property name="text"><string>Koşulları okudum</string></property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="kayit_ol_buton">
+           <property name="text"><string>KAYIT OL</string></property>
+           <property name="styleSheet"><string>QPushButton{background: #3a1c71; color: white; padding: 15px; border-radius: 10px; font-weight: bold;}</string></property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="giris_yap_link">
+           <property name="text"><string>Hesabınız var mı? Giriş Yapın</string></property>
+           <property name="alignment"><set>Qt::AlignCenter</set></property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="verticalSpacer_form_alt">
+           <property name="orientation"><enum>Qt::Vertical</enum></property>
+           <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+          </spacer>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

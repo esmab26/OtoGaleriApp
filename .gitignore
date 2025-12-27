@@ -1,0 +1,20 @@
+# Sanal ortam klasörü
+env/
+
+# Ortam değişkenleri dosyası
+.env
+
+# PyQt ve Python derleme dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Log ve veri tabanları (geçici dosyalar)
+*.log
+*.sqlite3
+*.db
+
+# Sistem dosyaları (Windows ve Mac)
+.DS_Store
+Thumbs.db

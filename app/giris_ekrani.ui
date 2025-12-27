@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Giriş Yap</string>
+  </property>
+  
+  <layout class="QHBoxLayout" name="horizontalLayout_root">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   
+   <item>
+    <widget class="QFrame" name="sol_panel">
+     <property name="styleSheet">
+      <string notr="true">
+       QFrame#sol_panel {
+           background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, 
+               stop:0 #3a1c71, 
+               stop:0.5 #d76d77, 
+               stop:1 #ffaf7b);
+           border: none;
+       }
+      </string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_sol">
+      <item>
+       <spacer name="verticalSpacer_sol_ust">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="marka_baslik">
+        <property name="styleSheet">
+         <string notr="true">
+             color: white; font-size: 38pt; font-weight: bold; font-family: 'Segoe UI', sans-serif; background: transparent; padding-bottom: 10px;
+         </string>
+        </property>
+        <property name="text"><string>SürüşeGEL</string></property>
+        <property name="alignment"><set>Qt::AlignCenter</set></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="slogan">
+        <property name="styleSheet">
+         <string notr="true">
+             color: rgba(255, 255, 255, 220); font-size: 14pt; font-style: italic; background: transparent; font-weight: 500;
+         </string>
+        </property>
+        <property name="text"><string>&quot;Hayallerinizdeki araca giden yol.&quot;</string></property>
+        <property name="alignment"><set>Qt::AlignCenter</set></property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="verticalSpacer_sol_alt">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+       </spacer>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QFrame" name="sag_panel">
+     <property name="minimumSize"><size><width>450</width><height>0</height></size></property>
+     <property name="maximumSize"><size><width>500</width><height>16777215</height></size></property>
+     <property name="styleSheet">
+      <string notr="true">
+       QFrame#sag_panel {
+           /* İŞTE SİHİR BURADA: Beyazdan çok hafif bir gül kurusuna geçiş */
+           background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+               stop:0 #ffffff, 
+               stop:1 #fceef0); 
+       }
+      </string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_sag">
+      <property name="spacing"><number>25</number></property>
+      <property name="leftMargin"><number>50</number></property>
+      <property name="rightMargin"><number>50</number></property>
+      <property name="topMargin"><number>60</number></property>
+      <property name="bottomMargin"><number>60</number></property>
+      
+      <item>
+       <spacer name="verticalSpacer_form_ust">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="giris_baslik">
+        <property name="styleSheet">
+         <string notr="true">
+             color: #4a2c4a; /* Simsiyah değil, koyu mürdüm/gri */
+             font-size: 26pt; font-weight: bold; background: transparent;
+         </string>
+        </property>
+        <property name="text"><string>Hoş Geldiniz</string></property>
+       </widget>
+      </item>
+      
+      <item>
+       <widget class="QLabel" name="giris_altbaslik">
+        <property name="styleSheet">
+         <string notr="true">
+             color: #8e7f8e; /* Yazıyı yumuşattık */
+             font-size: 11pt; background: transparent; padding-bottom: 10px;
+         </string>
+        </property>
+        <property name="text"><string>Lütfen hesap bilgilerinizle giriş yapın.</string></property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLineEdit" name="email">
+        <property name="styleSheet">
+         <string notr="true">
+             QLineEdit {
+                 background-color: rgba(255, 255, 255, 0.9); /* Hafif transparanlık */
+                 border: 1px solid #e0d0e0; /* Kenarlık rengi de yumuşadı */
+                 border-radius: 10px;
+                 padding: 15px;
+                 font-size: 11pt;
+                 color: #333;
+             }
+             QLineEdit:focus {
+                 border: 2px solid #d76d77; background-color: #fff;
+             }
+         </string>
+        </property>
+        <property name="placeholderText"><string>E-posta Adresi</string></property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLineEdit" name="sifre">
+        <property name="styleSheet">
+         <string notr="true">
+             QLineEdit {
+                 background-color: rgba(255, 255, 255, 0.9);
+                 border: 1px solid #e0d0e0;
+                 border-radius: 10px;
+                 padding: 15px;
+                 font-size: 11pt;
+                 color: #333;
+             }
+             QLineEdit:focus {
+                 border: 2px solid #d76d77; background-color: #fff;
+             }
+         </string>
+        </property>
+        <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+        <property name="placeholderText"><string>Şifre</string></property>
+       </widget>
+      </item>
+      
+      <item>
+       <widget class="QPushButton" name="giris_yap_buton">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="styleSheet">
+         <string notr="true">
+             QPushButton {
+                 background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #3a1c71, stop:1 #d76d77);
+                 color: white; border-radius: 10px; padding: 15px; font-size: 13pt; font-weight: bold; border: none;
+             }
+             QPushButton:hover {
+                 background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #d76d77, stop:1 #3a1c71);
+             }
+             QPushButton:pressed { padding-top: 17px; padding-left: 17px; }
+         </string>
+        </property>
+        <property name="text"><string>GİRİŞ YAP</string></property>
+       </widget>
+      </item>
+      
+      <item>
+       <widget class="QLabel" name="kayit_ol">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="styleSheet">
+         <string notr="true">
+             QLabel { color: #8e7f8e; font-size: 10pt; }
+             QLabel:hover { color: #d76d77; font-weight: bold; }
+         </string>
+        </property>
+        <property name="text"><string>Hesabınız yok mu? Hemen Kayıt Olun</string></property>
+        <property name="alignment"><set>Qt::AlignCenter</set></property>
+       </widget>
+      </item>
+      
+      <item>
+       <spacer name="verticalSpacer_form_alt">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+       </spacer>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

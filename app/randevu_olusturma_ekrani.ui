@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RandevuOlusturmaEkrani</class>
+ <widget class="QWidget" name="RandevuOlusturmaEkrani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Randevu Oluşturma</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+#RandevuOlusturmaEkrani {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, 
+                stop:0 #3a1c71, 
+                stop:0.5 #d76d77, 
+                stop:1 #ffaf7b);
+}
+* {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+QWidget {
+    background-color: transparent;  
+}
+QLabel#randevu_baslik_label {
+    font-size: 28pt;
+    font-weight: bold;
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+QLineEdit, QComboBox {
+    background-color: white;
+    border: 1px solid #d76d77;
+    border-radius: 8px;
+    padding: 10px;
+    color: #263238;
+    font-size: 12pt;
+}
+QComboBox QAbstractItemView {
+    background-color: white;
+    color: #263238;
+    selection-background-color: #d76d77;
+    selection-color: white;
+}
+QCalendarWidget {  
+    background-color: #ffffff; 
+    border-radius: 8px;
+}
+QCalendarWidget QWidget {
+    background-color: #ffffff;
+    color: #333333;
+}
+QCalendarWidget QAbstractItemView:enabled {
+    color: #333333; 
+    background-color: #ffffff;
+    selection-background-color: #d76d77; 
+    selection-color: white;
+}
+QFrame#arac_bilgi_frame, QFrame#form_frame {   
+    background-color: rgba(0, 0, 0, 80);
+    border-radius: 15px;    
+    padding: 20px;
+}
+QPushButton {
+    background-color: #3a1c71;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    padding: 10px 15px;
+    font-size: 12pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #d76d77;
+}
+QPushButton#randevu_kaydet_btn {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, 
+        stop:0 #3a1c71, 
+        stop:1 #d76d77);
+    font-size: 16pt;
+    padding: 15px;
+}
+QScrollBar:vertical {
+    border: none;
+    background: rgba(255, 255, 255, 0.1);    
+    width: 8px;
+}
+QScrollBar::handle:vertical {
+    background: #ffaf7b;
+    border-radius: 4px;
+}
+</string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout_ana">
+   <property name="leftMargin"><number>40</number></property>
+   <property name="topMargin"><number>30</number></property>
+   <property name="rightMargin"><number>40</number></property>
+   <property name="bottomMargin"><number>30</number></property>
+
+   <item>
+    <widget class="QPushButton" name="geri_don_randevu_btn">
+     <property name="text">
+      <string>&lt; Ana Ekrana Geri Dön</string>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>330</width>
+       <height>16777215</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="randevu_baslik_label">
+     <property name="text">
+      <string>Test Sürüşü Randevusu</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <layout class="QVBoxLayout" name="verticalLayout_4">
+       <item>
+        <widget class="QFrame" name="content_frame">
+         <layout class="QHBoxLayout">
+
+          <item>
+           <widget class="QFrame" name="arac_bilgi_frame">
+            <property name="minimumSize">
+             <size>
+              <width>350</width>
+              <height>0</height>
+             </size>
+            </property>
+            <layout class="QVBoxLayout">
+             <item>
+              <widget class="QLabel" name="arac_foto_placeholder">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Ignored" vsizetype="Fixed">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>250</height>
+                </size>
+               </property>
+               <property name="scaledContents">
+                <bool>true</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">background-color: rgba(255,255,255,20); border-radius: 10px;</string>
+               </property>
+               <property name="text">
+                <string>ARAÇ FOTOĞRAFI</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+
+             <item>
+              <widget class="QLabel" name="arac_ad_label">
+               <property name="styleSheet">
+                <string notr="true">font-size: 16pt; font-weight: bold; color: #ffaf7b;</string>
+               </property>
+               <property name="text">
+                <string>BMW iX M60</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+
+             <item>
+              <widget class="QLabel" name="kibarca_label">
+               <property name="text">
+                <string>Bu araç için randevu oluşturarak test sürüşü yapabilirsiniz.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+
+          <item>
+           <widget class="QFrame" name="form_frame">
+            <layout class="QVBoxLayout">
+             <item>
+              <widget class="QLabel" name="label_tarih">
+               <property name="text">
+                <string>1. Randevu Tarihi Seçiniz:</string>
+               </property>
+              </widget>
+             </item>
+
+             <item>
+              <widget class="QCalendarWidget" name="randevu_takvim"/>
+             </item>
+
+             <item>
+              <widget class="QComboBox" name="saat_combo"/>
+             </item>
+
+             <item>
+              <widget class="QLineEdit" name="musteri_isim_input">
+               <property name="placeholderText">
+                <string>Adınız Soyadınız</string>
+               </property>
+              </widget>
+             </item>
+
+             <item>
+              <widget class="QLineEdit" name="musteri_email_input">
+               <property name="placeholderText">
+                <string>E-Posta Adresiniz</string>
+               </property>
+              </widget>
+             </item>
+
+             <item>
+              <widget class="QPushButton" name="randevu_kaydet_btn">
+               <property name="text">
+                <string>Randevuyu Onayla</string>
+               </property>
+              </widget>
+             </item>
+
+            </layout>
+           </widget>
+          </item>
+
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

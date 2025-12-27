@@ -1,0 +1,488 @@
+[
+  {
+    "marka": "Fiat",
+    "model": "Egea",
+    "yil": 2023,
+    "fiyat": 950000,
+    "aciklama": "Türkiye'nin en çok tercih edilen, yakıt cimrisi aile aracı. Servis bakımlı.",
+    "teknik_detaylar": ["1.4 Fire 95 HP Motor", "Ortalama Yakıt: 6.4L/100km", "520 Litre Bagaj Hacmi", "City Modu (Yumuşak Direksiyon)", "Yokuş Kalkış Desteği", "Apple CarPlay & Android Auto", "5 Yıl/100.000 km Garanti", "Hız Sabitleme Sistemi"],
+    "resim": "/assets/images/fiat-egea.jpg"
+  },
+  {
+    "marka": "Renault",
+    "model": "Clio",
+    "yil": 2024,
+    "fiyat": 1150000,
+    "aciklama": "Şehir içi kullanım için ideal, dinamik ve sportif tasarım.",
+    "teknik_detaylar": ["1.0 TCe 90 HP Turbo Motor", "X-Tronic Otomatik Şanzıman", "Ortalama Yakıt: 5.2L/100km", "Hayalet Gösterge Ekranı", "Anahtarsız Giriş ve Çalıştırma", "Full LED Pure Vision Farlar", "Şerit Takip Sistemi", "391 Litre Bagaj"],
+    "resim": "/assets/images/renault-clio.jpg"
+  },
+  {
+    "marka": "Hyundai",
+    "model": "i20",
+    "yil": 2023,
+    "fiyat": 1080000,
+    "aciklama": "Modern teknoloji donanımları ve geniş iç hacim.",
+    "teknik_detaylar": ["1.4 MPI 100 HP Atmosferik", "6 İleri Tam Otomatik Vites", "10.25 inç Dokunmatik Ekran", "Kablosuz Şarj Ünitesi", "Geri Görüş Kamerası", "Sunroof (Açılır Tavan)", "Şerit Takip Asistanı", "Ambiyans Aydınlatma"],
+    "resim": "/assets/images/hyundai-i20.jpg"
+  },
+  {
+    "marka": "Dacia",
+    "model": "Duster",
+    "yil": 2024,
+    "fiyat": 1350000,
+    "aciklama": "Hem şehirde hem arazide güçlü performans, ekonomik sürüş.",
+    "teknik_detaylar": ["1.0 ECO-G 100 HP (LPG'li)", "Fabrika Çıkışlı LPG Sistemi", "Yerden Yüksek SUV Yapısı", "360 Derece Kamera Sistemi", "Kör Nokta Uyarı Sistemi", "478 Litre Geniş Bagaj", "8 inç Multimedya Ekranı", "Eco Modu ile Yakıt Tasarrufu"],
+    "resim": "/assets/images/dacia-duster.jpg"
+  },
+  {
+    "marka": "Toyota",
+    "model": "Corolla",
+    "yil": 2022,
+    "fiyat": 1420000,
+    "aciklama": "Dünyanın en çok satan sedanı, sorunsuzluk abidesi.",
+    "teknik_detaylar": ["1.5 Dynamic Force 123 HP", "Multidrive S Otomatik Vites", "Toyota Safety Sense Güvenlik", "Adaptif Hız Sabitleyici", "Kablosuz Telefon Şarjı", "471 Litre Bagaj", "Otomatik Uzun Far Asistanı", "Elektronik Park Freni"],
+    "resim": "/assets/images/toyota-corolla.jpg"
+  },
+  {
+    "marka": "Honda",
+    "model": "City",
+    "yil": 2023,
+    "fiyat": 1250000,
+    "aciklama": "Akıllı sedan konsepti, sınıfının en geniş bagajı.",
+    "teknik_detaylar": ["1.5 i-VTEC 121 HP Motor", "CVT Şanzıman (Sarsıntısız)", "519 Litre Devasa Bagaj", "8 inç Multimedya Ekranı", "Anahtarsız Çalıştırma", "LED Gündüz Farları", "Hız Sabitleme", "Paddle Shift (F1 Vites)"],
+    "resim": "/assets/images/honda-city.jpg"
+  },
+  {
+    "marka": "Opel",
+    "model": "Corsa",
+    "yil": 2024,
+    "fiyat": 1220000,
+    "aciklama": "Alman mühendisliği, keskin hatlar ve sportif sürüş.",
+    "teknik_detaylar": ["1.2 Turbo 100 HP Motor", "EAT8 8 İleri Otomatik Vites", "Panoramik Cam Tavan", "Şerit Koruma Özelliği", "Aktif Acil Fren Sistemi", "7 inç Dijital Sürücü Ekranı", "Isıtmalı Ön Koltuklar", "Spor Sürüş Modu"],
+    "resim": "/assets/images/opel-corsa.jpg"
+  },
+  {
+    "marka": "Citroen",
+    "model": "C3 Aircross",
+    "yil": 2023,
+    "fiyat": 1300000,
+    "aciklama": "Yüksek konfor odaklı, modüler kompakt SUV.",
+    "teknik_detaylar": ["1.2 PureTech 130 HP", "EAT6 Tam Otomatik", "Advanced Comfort Koltuklar", "Açılır Panoramik Cam Tavan", "Grip Control (Arazi Modu)", "Head-Up Display (Hayalet Ekran)", "Kaydırılabilir Arka Koltuklar", "Renkli Tavan Barları"],
+    "resim": "/assets/images/citroen-c3-aircross.jpg"
+  },
+  {
+    "marka": "Kia",
+    "model": "Picanto",
+    "yil": 2024,
+    "fiyat": 980000,
+    "aciklama": "Şehrin en pratik ve park sorunu olmayan aracı.",
+    "teknik_detaylar": ["1.0 DPI 67 HP Atmosferik", "AMT Otomatikleştirilmiş Vites", "Sadece 4.9L/100km Tüketim", "8 inç Dokunmatik Ekran", "Geri Görüş Kamerası", "Bluetooth Bağlantısı", "Otomatik Yanan Farlar", "Kompakt Boyut (Park Kolaylığı)"],
+    "resim": "/assets/images/kia-picanto.jpg"
+  },
+  {
+    "marka": "Seat",
+    "model": "Ibiza",
+    "yil": 2023,
+    "fiyat": 1100000,
+    "aciklama": "Genç ruhlu, dinamik tasarım ve güçlü motor.",
+    "teknik_detaylar": ["1.0 EcoTSI 110 HP Motor", "DSG 7 İleri Otomatik", "Full LED Farlar", "Çift Bölgeli Dijital Klima", "8.25 inç Multimedya", "Yorgunluk Tespit Sistemi", "Hız Limitleyici", "Yağmur Sensörü"],
+    "resim": "/assets/images/seat-ibiza.jpg"
+  },
+  {
+    "marka": "Volkswagen",
+    "model": "Passat",
+    "yil": 2022,
+    "fiyat": 2250000,
+    "aciklama": "D segmentinin lideri, prestij ve konfor bir arada.",
+    "teknik_detaylar": ["1.5 TSI 150 HP ACT Motor", "DSG 7 İleri Otomatik", "Elegance Donanım Paketi", "Matrix LED Farlar (IQ.LIGHT)", "Masajlı ErgoComfort Koltuklar", "Kablosuz App-Connect", "3 Bölgeli Tam Otomatik Klima", "Anahtarsız Giriş Çıkış"],
+    "resim": "/assets/images/vw-passat.jpg"
+  },
+  {
+    "marka": "Ford",
+    "model": "Focus",
+    "yil": 2023,
+    "fiyat": 1650000,
+    "aciklama": "Sınıfının en iyi yol tutuşuna sahip aracı.",
+    "teknik_detaylar": ["1.5 EcoBlue 120 HP Dizel", "8 İleri Otomatik Şanzıman", "SYNC 4 Multimedya (13.2 inç)", "Bang & Olufsen Ses Sistemi", "Ford Co-Pilot 360", "Head-Up Display", "Bağımsız Arka Süspansiyon", "Kablosuz Şarj"],
+    "resim": "/assets/images/ford-focus.jpg"
+  },
+  {
+    "marka": "Peugeot",
+    "model": "3008",
+    "yil": 2023,
+    "fiyat": 1950000,
+    "aciklama": "Ödüllü i-Cockpit tasarımı ve üstün sürüş keyfi.",
+    "teknik_detaylar": ["1.5 BlueHDi 130 HP Dizel", "EAT8 Joystick Vites", "Yeni Nesil i-Cockpit", "Black Diamond Tavan", "Focal Premium Ses Sistemi", "Grip Control (5 Farklı Sürüş Modu)", "Elektrikli Bagaj Kapağı", "Şerit Konumlandırma Asistanı"],
+    "resim": "/assets/images/peugeot-3008.jpg"
+  },
+  {
+    "marka": "Honda",
+    "model": "Civic",
+    "yil": 2023,
+    "fiyat": 1850000,
+    "aciklama": "Performans ve güvenliğin buluştuğu nokta.",
+    "teknik_detaylar": ["1.5 VTEC Turbo 182 HP", "Geliştirilmiş CVT Şanzıman", "Honda SENSING Güvenlik Paketi", "Açılır Cam Tavan", "Isıtmalı Ön Koltuklar", "9 inç Dokunmatik Ekran", "LPG Uyumlu Motor Seçeneği", "Anahtarsız Çalıştırma"],
+    "resim": "/assets/images/honda-civic.jpg"
+  },
+  {
+    "marka": "Toyota",
+    "model": "RAV4 Hybrid",
+    "yil": 2022,
+    "fiyat": 2850000,
+    "aciklama": "Güçlü hibrit teknolojisi ve 4x4 çekiş sistemi.",
+    "teknik_detaylar": ["2.5 Hybrid Motor 222 HP", "e-CVT Şanzıman", "Akıllı 4x4 Sistemi (AWD-i)", "Şehir İçi Elektrikli Sürüş", "580 Litre Bagaj", "JBL Premium Ses Sistemi", "360 Derece Panoramik Kamera", "Isıtmalı ve Soğutmalı Koltuklar"],
+    "resim": "/assets/images/toyota-rav4.jpg"
+  },
+  {
+    "marka": "Skoda",
+    "model": "Superb",
+    "yil": 2023,
+    "fiyat": 2350000,
+    "aciklama": "Devasa iç hacim ve protokol konforu.",
+    "teknik_detaylar": ["1.5 TSI 150 HP ACT", "625 Litre Devasa Bagaj", "Makam Perdeleri", "Kristal Tasarım LED Farlar", "10.25 inç Dijital Gösterge", "Elektrikli Hafızalı Koltuklar", "Şemsiye Gözü (Kapı İçi)", "Adaptif Hız Sabitleyici"],
+    "resim": "/assets/images/skoda-superb.jpg"
+  },
+  {
+    "marka": "Volkswagen",
+    "model": "Tiguan",
+    "yil": 2023,
+    "fiyat": 2450000,
+    "aciklama": "Güçlü, teknolojik ve geniş aile SUV'u.",
+    "teknik_detaylar": ["1.5 TSI 150 HP Motor", "DSG Şanzıman", "R-Line Dış Tasarım Paketi", "Panoramik Açılır Cam Tavan", "IQ.LIGHT LED Matrix Farlar", "30 Renkli Ambiyans Aydınlatma", "Isıtmalı Ön Koltuklar", "20 inç Alaşım Jantlar"],
+    "resim": "/assets/images/vw-tiguan.jpg"
+  },
+  {
+    "marka": "Tesla",
+    "model": "Model Y",
+    "yil": 2023,
+    "fiyat": 2750000,
+    "aciklama": "Elektrikli geleceğin en popüler SUV modeli.",
+    "teknik_detaylar": ["Long Range Dual Motor (AWD)", "533 km Menzil (WLTP)", "0-100 km/s: 5.0 Saniye", "Otopilot Özelliği", "15 inç Dokunmatik Ekran", "Supercharger Hızlı Şarj Desteği", "Isı Pompası (Kış Verimliliği)", "Cam Tavan (Tüm Yüzey)"],
+    "resim": "/assets/images/tesla-modely.jpg"
+  },
+  {
+    "marka": "Nissan",
+    "model": "Qashqai",
+    "yil": 2024,
+    "fiyat": 2150000,
+    "aciklama": "e-Power teknolojisi ile elektrikli sürüş hissi.",
+    "teknik_detaylar": ["e-Power (Benzinli Jeneratör, Elektrikli Çekiş)", "Şanzıman Yok (Doğrudan Tahrik)", "Masaj Fonksiyonlu Nappa Deri Koltuklar", "12.3 inç Dijital Gösterge", "Kablosuz Apple CarPlay", "ProPILOT Asistan", "Akıllı Çarpışma Önleme", "Cam Tavan"],
+    "resim": "/assets/images/nissan-qashqai.jpg"
+  },
+  {
+    "marka": "Opel",
+    "model": "Astra",
+    "yil": 2023,
+    "fiyat": 1780000,
+    "aciklama": "Keskin hatlar, dijital kokpit ve Alman tasarımı.",
+    "teknik_detaylar": ["1.2 Turbo 130 HP", "AT8 Otomatik Şanzıman", "Pure Panel Pro Kokpit (Dijital)", "IntelliLux LED Pixel Farlar", "AGR Onaylı Ergonomik Koltuklar", "360 Derece Görüş", "Isıtmalı Direksiyon", "Kablosuz Şarj"],
+    "resim": "/assets/images/opel-astra.jpg"
+  },
+  {
+    "marka": "MG",
+    "model": "4 Electric",
+    "yil": 2024,
+    "fiyat": 1600000,
+    "aciklama": "Uygun fiyatlı, arkadan itişli performanslı elektrikli.",
+    "teknik_detaylar": ["%100 Elektrikli 170 HP", "Arkadan İtişli (RWD)", "350 km Menzil (WLTP)", "50:50 Ağırlık Dağılımı (Spor Sürüş)", "V2L (Aracı Jeneratör Gibi Kullanma)", "10.25 inç Dokunmatik Ekran", "MG Pilot Sürüş Destek", "Hızlı Şarj (%10-80: 35 dk)"],
+    "resim": "/assets/images/mg-4-electric.jpg"
+  },
+  {
+    "marka": "Hyundai",
+    "model": "Tucson",
+    "yil": 2024,
+    "fiyat": 2250000,
+    "aciklama": "Parametrik tasarımıyla dikkat çeken SUV.",
+    "teknik_detaylar": ["1.6 T-GDI 180 HP", "4x4 Çekiş Sistemi (HTRAC)", "Elite Plus Donanım", "Krell Premium Ses Sistemi", "Kör Nokta Görüntüleme (Ekranda)", "Isıtmalı ve Soğutmalı Koltuklar", "Uzaktan Park Asistanı", "10.25 inç Navigasyon"],
+    "resim": "/assets/images/hyundai-tucson.jpg"
+  },
+  {
+    "marka": "Renault",
+    "model": "Austral",
+    "yil": 2023,
+    "fiyat": 1950000,
+    "aciklama": "Teknolojik ve hibrit destekli yeni nesil SUV.",
+    "teknik_detaylar": ["1.3 Mild Hybrid 160 HP", "X-Tronic Otomatik", "4Control (Arka Tekerlekler Döner)", "OpenR Link (Google Entegreli Ekran)", "Harman Kardon Ses Sistemi", "20 inç Jantlar", "9.3 inç Head-Up Display", "Masajlı Sürücü Koltuğu"],
+    "resim": "/assets/images/renault-austral.jpg"
+  },
+  {
+    "marka": "Cupra",
+    "model": "Formentor",
+    "yil": 2023,
+    "fiyat": 2550000,
+    "aciklama": "Performans ve stilin mükemmel uyumu.",
+    "teknik_detaylar": ["1.5 TSI 150 HP", "DSG 7 İleri", "Bucket (Yarış Tipi) Koltuklar", "Mat Renk Seçenekleri", "19 inç Bakır Renkli Jantlar", "Infinite LED Arka Stoplar", "Beats Audio Ses Sistemi", "Spor Direksiyon ve Vites Kulakçıkları"],
+    "resim": "/assets/images/cupra-formentor.jpg"
+  },
+  {
+    "marka": "Alfa Romeo",
+    "model": "Tonale",
+    "yil": 2023,
+    "fiyat": 2650000,
+    "aciklama": "İtalyan estetiği ve hibrit teknolojisi.",
+    "teknik_detaylar": ["1.5 Hibrit 160 HP", "7 İleri TCT Şanzıman", "NFT Dijital Sertifika", "Matrix LED Farlar (3+3)", "Brembo Fren Kaliperleri", "Harman Kardon Ses Sistemi", "12.3 inç Cannocchiale Gösterge", "Elektrikli Bagaj"],
+    "resim": "/assets/images/alfa-tonale.jpg"
+  },
+  {
+    "marka": "BMW",
+    "model": "320i",
+    "yil": 2023,
+    "fiyat": 3550000,
+    "aciklama": "Sürüş keyfi denince akla gelen ilk sedan.",
+    "teknik_detaylar": ["1.6 Turbo 170 HP", "M Sport Paket", "BMW Curved Display (Kavisli Ekran)", "Head-Up Display", "Harman Kardon Ses Sistemi", "Lazer Farlar (500m Menzil)", "Spor Deri Koltuklar", "M Sport Frenler"],
+    "resim": "/assets/images/bmw-320i.jpg"
+  },
+  {
+    "marka": "Mercedes",
+    "model": "C 200",
+    "yil": 2023,
+    "fiyat": 3650000,
+    "aciklama": "Konfor, prestij ve teknolojinin zirvesi.",
+    "teknik_detaylar": ["1.5 Turbo + EQ Boost (204+20 HP)", "9G-Tronic Şanzıman", "AMG İç ve Dış Tasarım", "Burmester 3D Surround Ses", "11.9 inç Dikey Medya Ekranı", "Digital Light Farlar", "Arka Aks Yönlendirme", "Keyless-Go"],
+    "resim": "/assets/images/mercedes-c200.jpg"
+  },
+  {
+    "marka": "Audi",
+    "model": "A4",
+    "yil": 2023,
+    "fiyat": 3450000,
+    "aciklama": "Quattro çekiş sistemi ile güvenli sürüş.",
+    "teknik_detaylar": ["40 TDI 204 HP (Dizel)", "Quattro 4 Çeker", "S-Line Spor Paket", "Bang & Olufsen Ses Sistemi", "Audi Virtual Cockpit Plus", "Matrix LED Farlar", "Kayar Sinyaller", "3 Bölgeli Klima"],
+    "resim": "/assets/images/audi-a4.jpg"
+  },
+  {
+    "marka": "Volvo",
+    "model": "XC60",
+    "yil": 2023,
+    "fiyat": 4250000,
+    "aciklama": "İskandinav güvenliği ve şıklığı.",
+    "teknik_detaylar": ["B4 Mild Hybrid Dizel 197 HP", "AWD 4 Çeker", "Google Entegreli Multimedya", "Bowers & Wilkins Ses Sistemi", "Nappa Deri Havalandırmalı Koltuklar", "Pilot Assist (Otonom Sürüş)", "Kristal Vites Topuzu", "Hava Temizleme Sistemi (PM 2.5)"],
+    "resim": "/assets/images/volvo-xc60.jpg"
+  },
+  {
+    "marka": "BMW",
+    "model": "5 Serisi",
+    "yil": 2024,
+    "fiyat": 5600000,
+    "aciklama": "Business sedan sınıfının tartışmasız lideri.",
+    "teknik_detaylar": ["520d xDrive 190 HP", "M Sport Pro Paket", "Interaction Bar (Dokunmatik Panel)", "BMW Live Cockpit Professional", "Sky Lounge Panoramik Tavan", "Park Asistanı Plus", "Isıtmalı Direksiyon", "Kablosuz Apple CarPlay"],
+    "resim": "/assets/images/bmw-5serisi.jpg"
+  },
+  {
+    "marka": "Mercedes",
+    "model": "E Serisi",
+    "yil": 2024,
+    "fiyat": 5900000,
+    "aciklama": "Zeka ve lüksün birleşimi.",
+    "teknik_detaylar": ["E180 170 HP Benzin", "Exclusive Paket", "MBUX Superscreen (Ön Yolcu Ekranı)", "Airatic Havalı Süspansiyon", "4.5 Derece Arka Aks Yönlendirme", "Burmester 4D Ses Sistemi", "Aktif Ortam Aydınlatma", "Dijital Anahtar Hazırlığı"],
+    "resim": "/assets/images/mercedes-eserisi.jpg"
+  },
+  {
+    "marka": "Audi",
+    "model": "Q5 Sportback",
+    "yil": 2024,
+    "fiyat": 5250000,
+    "aciklama": "Coupe tasarımlı sportif SUV.",
+    "teknik_detaylar": ["40 TDI Quattro 204 HP", "S Tronic Şanzıman", "OLED Arka Stoplar", "S-Line İç ve Dış Paket", "Adaptif Havalı Süspansiyon", "360 Çevre Görüş Kamerası", "Audi Phone Box", "Elektrikli Bagaj"],
+    "resim": "/assets/images/audi-q5.jpg"
+  },
+  {
+    "marka": "Tesla",
+    "model": "Model 3",
+    "yil": 2024,
+    "fiyat": 2450000,
+    "aciklama": "Hız, menzil ve minimalizm.",
+    "teknik_detaylar": ["Performance AWD", "0-100 km/s: 3.3 Saniye", "Menzil: 547 km", "Pist Modu", "Karbon Fiber Spoiler", "20 inç Überturbine Jantlar", "Premium Ses Sistemi", "Tam Otonom Sürüş Kabiliyeti"],
+    "resim": "/assets/images/tesla-model3.jpg"
+  },
+  {
+    "marka": "BMW",
+    "model": "i4",
+    "yil": 2023,
+    "fiyat": 4150000,
+    "aciklama": "Gran Coupe formunda elektrikli sürüş.",
+    "teknik_detaylar": ["eDrive40 M Sport", "Arkadan İtiş 340 HP", "590 km Menzil (WLTP)", "IconicSounds (Hans Zimmer Motor Sesi)", "Kavisli Ekran", "M Aerodinamik Jantlar", "Lazer Farlar", "Adaptif M Süspansiyon"],
+    "resim": "/assets/images/bmw-i4.jpg"
+  },
+  {
+    "marka": "Mercedes",
+    "model": "EQE SUV",
+    "yil": 2024,
+    "fiyat": 5150000,
+    "aciklama": "Tamamen elektrikli lüks SUV deneyimi.",
+    "teknik_detaylar": ["EQE 350+ 292 HP", "550 km Menzil", "Hyperscreen (Opsiyonel)", "HEPA Hava Filtresi", "Digital Light Farlar", "Artırılmış Gerçeklikli Navigasyon", "10 Derece Arka Aks Yönlendirme", "Elektrikli Gizli Kapı Kolları"],
+    "resim": "/assets/images/mercedes-eqe.jpg"
+  },
+  {
+    "marka": "Range Rover",
+    "model": "SV",
+    "yil": 2024,
+    "fiyat": 18500000,
+    "aciklama": "Kişiselleştirilmiş lüksün zirvesi.",
+    "teknik_detaylar": ["4.4L V8 530 HP Twin Turbo", "LWB (Uzun Şasi)", "Executive Class Arka Koltuklar", "24 Yönlü Masajlı Koltuklar", "Meridian Signature Ses Sistemi (1600W)", "Buzdolabı", "Seramik Kontrol Düğmeleri", "Otomatik Kapanan Kapılar"],
+    "resim": "/assets/images/range-rover-sv.jpg"
+  },
+  {
+    "marka": "DS",
+    "model": "7",
+    "yil": 2022,
+    "fiyat": 2650000,
+    "aciklama": "Fransız zarafeti ve yüksek konfor.",
+    "teknik_detaylar": ["E-Tense 300 HP 4x4 (Şarjlı Hibrit)", "DS Active Scan Süspansiyon (Kamera ile Yolu Tarar)", "Gece Görüş Sistemi (Night Vision)", "B.R.M R180 Analog Saat", "Focal Electra Ses Sistemi", "Nappa Deri Döşeme", "DS Pixel LED Vision 3.0", "Masajlı Koltuklar"],
+    "resim": "/assets/images/ds-7.jpg"
+  },
+  {
+    "marka": "Volvo",
+    "model": "XC90",
+    "yil": 2023,
+    "fiyat": 6600000,
+    "aciklama": "7 kişilik devasa ve güvenli yaşam alanı.",
+    "teknik_detaylar": ["B5 AWD Dizel 235 HP", "7 Koltuklu", "Orrefors Kristal Vites Topuzu", "Bowers & Wilkins Premium Ses", "Havalı Süspansiyon (Yükseklik Ayarlı)", "City Safety (Çarpışma Önleme)", "Panoramik Tavan", "Arka Kapı Güneşlikleri"],
+    "resim": "/assets/images/volvo-xc90.jpg"
+  },
+  {
+    "marka": "Audi",
+    "model": "A6",
+    "yil": 2023,
+    "fiyat": 5100000,
+    "aciklama": "Dijitalleşen kokpitiyle premium sedan.",
+    "teknik_detaylar": ["40 TDI Quattro 204 HP", "S-Line Paket", "Bang & Olufsen 3D Ses", "Çift Dokunmatik Ekran (MMI Touch)", "HD Matrix LED Farlar", "Vakum Kapılar", "4 Bölge Klima", "Adaptif Hız Sabitleyici"],
+    "resim": "/assets/images/audi-a6.jpg"
+  },
+  {
+    "marka": "Lexus",
+    "model": "NX 350h",
+    "yil": 2024,
+    "fiyat": 4900000,
+    "aciklama": "Japon mükemmeliyetçiliği ve hibrit motor.",
+    "teknik_detaylar": ["2.5L Tam Hibrit 244 HP", "E-Four 4 Çeker", "Mark Levinson Ses Sistemi", "14 inç Multimedya Ekranı", "E-Latch (Elektronik Kapı Açma)", "Gelişmiş Park Asistanı", "Head-Up Display", "Ahşap İç Dekorlar"],
+    "resim": "/assets/images/lexus-nx350h.jpg"
+  },
+  {
+    "marka": "Mercedes",
+    "model": "S Serisi",
+    "yil": 2023,
+    "fiyat": 12500000,
+    "aciklama": "Dünyanın en iyi otomobili olarak anılır.",
+    "teknik_detaylar": ["S400d 4Matic Long (Dizel)", "330 HP 700 Nm Tork", "Burmester 4D Surround", "Arka Koltuk Eğlence Paketi", "Masajlı ve Yatak Olabilen Koltuklar", "Dijital Işık (Projeksiyon Özellikli)", "Arka Aks Yönlendirme (10 Derece)", "Artırılmış Gerçeklikli Head-Up Display"],
+    "resim": "/assets/images/mercedes-s-class.jpg"
+  },
+  {
+    "marka": "BMW",
+    "model": "740d",
+    "yil": 2023,
+    "fiyat": 11800000,
+    "aciklama": "Sinema ekranlı arka koltuk deneyimi.",
+    "teknik_detaylar": ["xDrive 300 HP Dizel", "BMW Theater Screen (31 inç 8K Arka Ekran)", "Otomatik Açılan Kapılar", "Sky Lounge Panoramik Tavan", "Bowers & Wilkins Diamond Ses", "Executive Lounge Oturma", "Swarovski Kristal Farlar", "Park Asistanı Professional"],
+    "resim": "/assets/images/bmw-740d.jpg"
+  },
+  {
+    "marka": "Porsche",
+    "model": "Taycan",
+    "yil": 2024,
+    "fiyat": 9800000,
+    "aciklama": "Elektrikli spor otomobilin referans noktası.",
+    "teknik_detaylar": ["Taycan 4S 571 HP", "0-100 km/s: 4.0 Saniye", "Performance Battery Plus", "Yolcu Ekranı", "Panoramik Cam Tavan", "Sport Chrono Paket", "Porsche Electric Sport Sound", "18 Yönlü Spor Koltuklar"],
+    "resim": "/assets/images/porsche-taycan.jpg"
+  },
+  {
+    "marka": "Audi",
+    "model": "RS e-tron GT",
+    "yil": 2023,
+    "fiyat": 10800000,
+    "aciklama": "Fütüristik tasarım ve inanılmaz hız.",
+    "teknik_detaylar": ["Çift Elektrik Motoru 646 HP", "0-100 km/s: 3.3 Saniye", "Quattro Dört Çeker", "Karbon Fiber Tavan", "Bang & Olufsen 3D Ses", "Adaptif Havalı Süspansiyon", "Tungsten Karbür Frenler", "Lazer Farlar"],
+    "resim": "/assets/images/audi-rs-etron.jpg"
+  },
+  {
+    "marka": "Range Rover",
+    "model": "Sport",
+    "yil": 2023,
+    "fiyat": 13500000,
+    "aciklama": "Dinamik, lüks ve her zemine uygun.",
+    "teknik_detaylar": ["D300 Dizel 300 HP", "Autobiography Donanım", "Meridian 3D Ses Sistemi", "Havalı Süspansiyon", "ClearSight Dikiz Aynası", "Yumuşak Kapanan Kapılar", "22 inç Jantlar", "Arazi Yanıt Sistemi 2"],
+    "resim": "/assets/images/range-rover-sport.jpg"
+  },
+  {
+    "marka": "BMW",
+    "model": "X7",
+    "yil": 2023,
+    "fiyat": 14500000,
+    "aciklama": "BMW'nin en büyük ve en lüks SUV'u.",
+    "teknik_detaylar": ["xDrive40d 340 HP", "6 Kişilik (Captain Seats)", "Sky Lounge Tavan (LED Aydınlatmalı)", "Bowers & Wilkins Diamond Ses", "5 Bölgeli Klima", "Bardak Isıtma ve Soğutma", "Sürüş Asistanı Professional", "Integral Aktif Direksiyon"],
+    "resim": "/assets/images/bmw-x7.jpg"
+  },
+  {
+    "marka": "Mercedes",
+    "model": "G Serisi",
+    "yil": 2023,
+    "fiyat": 16500000,
+    "aciklama": "İkonik tasarım, durdurulamaz arazi yeteneği.",
+    "teknik_detaylar": ["G400d 330 HP 700 Nm", "3 Kilitli Diferansiyel", "AMG Line Paket", "Burmester Surround Ses", "Nappa Deri Döşeme", "Çelik Yan Basamaklar", "Multibeam LED Farlar", "Sunroof"],
+    "resim": "/assets/images/mercedes-g-class.jpg"
+  },
+  {
+    "marka": "Porsche",
+    "model": "Cayenne Coupe",
+    "yil": 2024,
+    "fiyat": 11500000,
+    "aciklama": "Bir spor otomobil gibi giden SUV.",
+    "teknik_detaylar": ["E-Hybrid 462 HP", "Sport Chrono Paket", "PASM (Aktif Süspansiyon)", "Panoramik Cam Tavan", "BOSE Ses Sistemi", "Soft Close (Vakum) Kapılar", "21 inç RS Spyder Jantlar", "Head-Up Display"],
+    "resim": "/assets/images/porsche-cayenne.jpg"
+  },
+  {
+    "marka": "Maserati",
+    "model": "Grecale",
+    "yil": 2023,
+    "fiyat": 7800000,
+    "aciklama": "İtalyan rüzgarı, Trofeo motor seçeneği.",
+    "teknik_detaylar": ["GT versiyon 300 HP Mild Hybrid", "Sonus Faber Ses Sistemi", "3 Ekranlı Kokpit", "İtalyan Deri Döşeme", "Karbon Fiber İç Trimler", "Havalı Süspansiyon", "Brembo Frenler", "Maserati Connect"],
+    "resim": "/assets/images/maserati-grecale.jpg"
+  },
+  {
+    "marka": "Porsche",
+    "model": "911 Carrera S",
+    "yil": 2024,
+    "fiyat": 18500000,
+    "aciklama": "Zamansız tasarım, saf sürüş keyfi.",
+    "teknik_detaylar": ["3.0 Boxer Motor 450 HP", "0-100 km/s: 3.5 Saniye", "PDK Şanzıman (Çift Kavrama)", "Sport Egzoz Sistemi", "PASM Spor Süspansiyon", "GT Spor Direksiyon", "Bose Ses Sistemi", "Matrix LED Farlar"],
+    "resim": "/assets/images/porsche-911.jpg"
+  },
+  {
+    "marka": "Ferrari",
+    "model": "Roma",
+    "yil": 2023,
+    "fiyat": 22500000,
+    "aciklama": "Yeni 'La Dolce Vita' (Tatlı Hayat).",
+    "teknik_detaylar": ["3.9L V8 Turbo 620 HP", "0-100 km/s: 3.4 Saniye", "F1 Şanzıman 8 İleri", "Yolcu Ekranı", "Karbon Seramik Frenler", "Magneride Süspansiyon", "JBL Premium Ses", "Aktif Arka Spoiler"],
+    "resim": "/assets/images/ferrari-roma.jpg"
+  },
+  {
+    "marka": "Lamborghini",
+    "model": "Urus",
+    "yil": 2024,
+    "fiyat": 25500000,
+    "aciklama": "Dünyanın ilk süper spor SUV'u (SSUV).",
+    "teknik_detaylar": ["4.0 V8 Bi-Turbo 666 HP (Performante)", "0-100 km/s: 3.3 Saniye", "Titanyum Egzoz Sistemi", "23 inç Jantlar", "Karbon Seramik Frenler", "ANIMA Sürüş Modları", "Bang & Olufsen Ses", "Alcantara İç Döşeme"],
+    "resim": "/assets/images/lamborghini-urus.jpg"
+  },
+  {
+    "marka": "Bentley",
+    "model": "Continental GT",
+    "yil": 2023,
+    "fiyat": 28500000,
+    "aciklama": "Grand Tourer sınıfının kralı.",
+    "teknik_detaylar": ["6.0 W12 Motor 659 HP", "0-100 km/s: 3.6 Saniye", "Dönen Ekran (Rotating Display)", "Mulliner Sürüş Özellikleri", "Elmas Dikişli Deri Koltuklar", "Naim for Bentley Ses Sistemi", "Üç Odacıklı Havalı Süspansiyon", "Gece Görüşü"],
+    "resim": "/assets/images/bentley-continental.jpg"
+  },
+  {
+    "marka": "Aston Martin",
+    "model": "DBX707",
+    "yil": 2023,
+    "fiyat": 24500000,
+    "aciklama": "Dünyanın en güçlü lüks SUV'larından biri.",
+    "teknik_detaylar": ["4.0 V8 AMG Motor 707 HP", "0-100 km/s: 3.3 Saniye", "9 İleri Islak Kavrama Şanzıman", "Karbon Seramik Frenler", "Aktif Egzoz Sistemi", "Spor Koltuklar", "360 Derece Kamera", "23 inç Jantlar"],
+    "resim": "/assets/images/astonmartin-dbx707.jpg"
+  }
+]

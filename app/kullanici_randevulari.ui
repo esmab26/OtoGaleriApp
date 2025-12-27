@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KullaniciRandevuEkrani</class>
+ <widget class="QWidget" name="KullaniciRandevuEkrani">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1000</width><height>750</height></rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    /* 1. TÜM PENCEREYİ KAPLAYAN GRADYAN */
+    #KullaniciRandevuEkrani {
+        background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, 
+            stop:0 #41295a, 
+            stop:0.5 #ed4264, 
+            stop:1 #ffedbc);
+    }
+
+    /* 2. ÜST BARIN BEYAZ OLMASINI ENGELLER */
+    QWidget#ust_bar_widget {
+        background: transparent;
+    }
+
+    #baslik_label {
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        background: transparent;
+    }
+
+    #btn_geri {
+        background-color: rgba(0, 0, 0, 100);
+        color: white;
+        border-radius: 15px;
+        padding: 10px 20px;
+        font-weight: bold;
+    }
+
+    /* 3. ALTTAKİ PEMBE PANEL */
+    QScrollArea {
+        border: none;
+        background-color: rgba(255, 182, 193, 120); /* Yumuşak pembe şeffaflık */
+        border-top-left-radius: 40px;
+        border-top-right-radius: 40px;
+    }
+
+    /* BEYAZLIĞI ÖLDÜREN KRİTİK AYAR */
+    #scrollAreaWidgetContents {
+        background: transparent;
+    }
+   </string>
+  </property>
+  
+  <layout class="QVBoxLayout" name="main_layout">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   
+   <item>
+    <widget class="QWidget" name="ust_bar_widget">
+     <layout class="QHBoxLayout" name="ust_icerik_layout">
+      <property name="leftMargin"><number>40</number></property>
+      <property name="topMargin"><number>40</number></property>
+      <property name="rightMargin"><number>40</number></property>
+      <property name="bottomMargin"><number>30</number></property>
+      <item>
+       <widget class="QLabel" name="baslik_label">
+        <property name="text"><string>Randevularım</string></property>
+       </widget>
+      </item>
+      <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item>
+       <widget class="QPushButton" name="btn_geri">
+        <property name="text"><string>← Geri Dön</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="widgetResizable"><bool>true</bool></property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <layout class="QVBoxLayout" name="randevu_listesi_layout">
+       <property name="spacing"><number>20</number></property>
+       <property name="leftMargin"><number>30</number></property>
+       <property name="topMargin"><number>30</number></property>
+       <property name="rightMargin"><number>30</number></property>
+       <property name="bottomMargin"><number>30</number></property>
+       <item><spacer><property name="orientation"><enum>Qt::Vertical</enum></property></spacer></item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>
